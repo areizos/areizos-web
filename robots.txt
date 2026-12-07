@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /vestal/
 
 Sitemap: https://areizos.com/sitemap.xml
