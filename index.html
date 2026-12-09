@@ -248,6 +248,101 @@ p[data-i=cl]::before{content:"🔑";font-size:14px}
  details.acc summary{height:88px}details.acc summary span{font-size:30px}
  footer{max-width:760px;padding-top:24px}
 }
+/* ===== visuals 2026-12: capas (Servicios), interfaz (Cómo trabajo), plano (Diseño web) ===== */
+:root{--sand:#f3e3cf;--bub:#d3f5e8;--tq:#0e9f9a;--or:#f2600c;--wf:#c8c2b5;--tl:#ddd8cc;--vsh:0 1px 2px rgba(40,30,10,.06),0 8px 26px rgba(40,30,10,.09)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--sand:#4a3f33;--bub:#1d4a40;--tq:#3fd0c9;--or:#ff8a45;--wf:#5a564d;--tl:#3a3832;--vsh:0 1px 2px rgba(0,0,0,.3),0 8px 26px rgba(0,0,0,.35)}}
+:root[data-theme=dark]{--sand:#4a3f33;--bub:#1d4a40;--tq:#3fd0c9;--or:#ff8a45;--wf:#5a564d;--tl:#3a3832;--vsh:0 1px 2px rgba(0,0,0,.3),0 8px 26px rgba(0,0,0,.35)}
+.vm{font-family:"JetBrains Mono",monospace}
+/* capas */
+.vx-cap{position:relative;height:345px;max-width:380px;margin:0 auto 18px}
+.vx-iso{position:absolute;left:6px;top:122px;width:150px;height:150px;transform:rotateX(58deg) rotateZ(-42deg);transform-style:preserve-3d}
+.vx-ly{position:absolute;inset:0;border-radius:13px;background:var(--card);box-shadow:0 0 0 1px var(--line),0 18px 30px rgba(40,30,10,.10);transform:translateZ(var(--z))}
+.vx-ly.a{--z:0px;background:var(--tint)}.vx-ly.b{--z:46px}.vx-ly.c{--z:92px}.vx-ly.d{--z:138px;padding:12px}
+.vx-ly.a i{position:absolute;inset:36px;border-radius:9px;border:1.5px solid var(--ink);background:var(--card)}
+.vx-ly.b i{position:absolute;left:26px;top:38px;width:98px;height:70px;border-radius:7px;border:1.5px solid var(--ink);overflow:hidden}
+.vx-ly.b i:before{content:"";position:absolute;left:-14px;top:-50px;width:126px;height:86px;border:1.5px solid var(--ink);transform:rotate(45deg) scale(.6);transform-origin:center bottom}
+.vx-ly.c i{position:absolute;left:22px;right:22px;top:58px;height:34px;border-radius:17px;background:var(--hi)}
+.vx-ly.d b{display:block;height:12px;width:60%;background:var(--ink);border-radius:3px;margin:6px 0 7px}
+.vx-ly.d s{display:block;height:5px;width:80%;background:var(--tl);border-radius:3px;margin-bottom:5px}
+.vx-ly.d s+s{width:55%}
+.vx-ly.d u{position:absolute;left:12px;bottom:14px;width:48px;height:16px;border-radius:5px;background:var(--tq)}
+.vx-ly.d em{position:absolute;right:12px;bottom:12px;width:62px;height:54px;border-radius:7px;background:var(--sand)}
+.vx-lab{position:absolute;left:190px;right:0;display:flex;gap:8px;align-items:center;font-size:14px;font-weight:500;line-height:1.3}
+.vx-lab:before{content:"";position:absolute;right:100%;width:30px;height:1px;background:var(--wf);margin-right:6px}
+.vx-lab small{display:block;font:400 10.5px "JetBrains Mono",monospace;color:var(--soft)}
+.vx-lab>span{font-size:15px}
+.vx-own{position:absolute;left:0;right:0;bottom:0;display:flex;gap:10px;align-items:center;background:var(--card);border-radius:10px;box-shadow:var(--vsh);padding:10px 14px;font-size:14px}
+.vx-own b{font:500 10.5px "JetBrains Mono",monospace;color:var(--bg);background:var(--tq);border-radius:5px;padding:3px 8px;margin-left:auto}
+.play .vx-ly{animation:vxrise .8s cubic-bezier(.2,.8,.2,1) both}
+.play .vx-ly.b{animation-delay:.12s}.play .vx-ly.c{animation-delay:.24s}.play .vx-ly.d{animation-delay:.36s}
+@keyframes vxrise{from{transform:translateZ(0);opacity:0}}
+.play .vx-lab{animation:vxfade .5s ease-out both}
+.play .vx-lab:nth-of-type(2){animation-delay:.42s}.play .vx-lab:nth-of-type(3){animation-delay:.3s}.play .vx-lab:nth-of-type(4){animation-delay:.18s}.play .vx-lab:nth-of-type(5){animation-delay:.06s}
+@keyframes vxfade{from{opacity:0;transform:translateX(-6px)}}
+@media(min-width:760px){.vx-cap{max-width:440px;height:375px}.vx-iso{left:20px;top:136px;width:170px;height:170px}.vx-ly.b{--z:52px}.vx-ly.c{--z:104px}.vx-ly.d{--z:156px}.vx-lab{left:230px}}
+/* interfaz */
+.vx-ph3{display:flex;gap:8px;margin:0 0 16px}
+.vx-ph{flex:1;min-width:0;height:236px;border-radius:18px;background:var(--card);box-shadow:var(--vsh),0 0 0 1px var(--line);padding:8px;position:relative;overflow:hidden;font-size:8.5px;line-height:1.35}
+.vx-ph:before{content:"";display:block;width:28px;height:5px;border-radius:3px;background:var(--tint);margin:0 auto 8px}
+.vx-st{font:500 8.5px "JetBrains Mono",monospace;color:var(--soft);display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;white-space:nowrap;overflow:hidden}
+.vx-st b{flex:none;width:16px;height:16px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font:600 9px "Hanken Grotesk",sans-serif;margin-right:4px}
+.vx-vid{height:50px;border-radius:9px;background:var(--ink);margin-bottom:6px;position:relative}
+.vx-vid i{position:absolute;right:6px;bottom:6px;width:24px;height:19px;border-radius:5px;background:var(--sand)}
+.vx-vid span{position:absolute;left:7px;top:6px;font:500 7.5px "JetBrains Mono",monospace;color:var(--bg)}
+.vx-vid span:before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--or);margin-right:4px}
+.vx-bu{padding:6px 8px;border-radius:10px;margin-bottom:5px;max-width:88%;background:var(--tint);border-bottom-left-radius:3px}
+.vx-bu.y{background:var(--bub);margin-left:auto;border-radius:10px;border-bottom-right-radius:3px}
+.vx-h5{font:500 11px/1.15 "Newsreader",serif;margin:2px 0 6px}
+.vx-ck{display:flex;gap:5px;align-items:flex-start;margin-bottom:5px;line-height:1.25}
+.vx-ck i{width:10px;height:10px;border-radius:3px;background:var(--tq);flex:none;position:relative;margin-top:1px}
+.vx-ck i:after{content:"";position:absolute;left:3px;top:1px;width:3px;height:5px;border:solid var(--card);border-width:0 1.4px 1.4px 0;transform:rotate(45deg)}
+.vx-pr{margin-top:7px;border-radius:8px;background:var(--tint);padding:6px 8px;font-size:8px;color:var(--soft)}
+.vx-pr b{display:block;font:500 9px "Hanken Grotesk";color:var(--ink)}
+.vx-pr b span{background:linear-gradient(transparent 55%,var(--hi) 55%)}
+.vx-sg{margin-top:7px;font:italic 500 12px "Newsreader",serif;border-bottom:1px solid var(--line);padding-bottom:2px}
+.vx-sg small{display:block;font:7.5px "JetBrains Mono",monospace;color:var(--soft);font-style:normal}
+.vx-u{font:8px "JetBrains Mono",monospace;background:var(--tint);border-radius:6px;padding:3px 6px;margin-bottom:7px;color:var(--soft);white-space:nowrap;overflow:hidden}
+.vx-hh{font:500 12px/1.1 "Newsreader",serif;margin-bottom:5px}
+.vx-ii{height:52px;border-radius:7px;background:var(--sand);margin-bottom:6px}
+.vx-bb{height:15px;width:60%;border-radius:5px;background:var(--ink)}
+.vx-to{position:absolute;left:8px;right:8px;bottom:9px;background:var(--ink);color:var(--bg);border-radius:9px;padding:7px 8px;display:flex;gap:6px;align-items:center}
+.vx-to i{width:12px;height:12px;border-radius:50%;background:var(--tq);flex:none;position:relative}
+.vx-to i:after{content:"";position:absolute;left:4px;top:2px;width:3px;height:6px;border:solid #fff;border-width:0 1.4px 1.4px 0;transform:rotate(45deg)}
+.play .vx-ph{animation:vxup .6s cubic-bezier(.2,.8,.2,1) both}.play .vx-ph:nth-child(2){animation-delay:.15s}.play .vx-ph:nth-child(3){animation-delay:.3s}
+.play .vx-to{animation:vxup .5s cubic-bezier(.2,.8,.2,1) both .9s}
+@keyframes vxup{from{opacity:0;transform:translateY(10px)}}
+@media(min-width:760px){.vx-ph3{gap:14px}.vx-ph{height:270px;font-size:10px;padding:10px}.vx-h5,.vx-hh{font-size:13.5px}.vx-pr b{font-size:10.5px}.vx-vid{height:62px}.vx-ii{height:66px}}
+/* plano (tap Diseño web) */
+.vx-hint{display:inline-block;margin-top:6px;font:500 11px "JetBrains Mono",monospace;color:var(--tq);cursor:pointer}
+.svc li.pin .vx-hint{display:none}
+.vx-pl{display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows .45s cubic-bezier(.2,.8,.2,1),opacity .3s,margin .45s}
+.vx-pl>div{overflow:hidden}
+.svc li.pin .vx-pl{grid-template-rows:1fr;opacity:1;margin-top:12px}
+.vx-bp{position:relative;border-radius:10px;box-shadow:0 0 0 1px var(--line);background-color:var(--card);
+ background-image:linear-gradient(color-mix(in srgb,var(--tq) 12%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--tq) 12%,transparent) 1px,transparent 1px),linear-gradient(color-mix(in srgb,var(--tq) 6%,transparent) 1px,transparent 1px),linear-gradient(90deg,color-mix(in srgb,var(--tq) 6%,transparent) 1px,transparent 1px);
+ background-size:40px 40px,40px 40px,8px 8px,8px 8px;background-position:-1px -1px;overflow:hidden}
+.vx-bp svg{display:block;width:100%;height:auto;color:var(--ink)}
+.vx-bp .k{fill:none;stroke:currentColor;stroke-width:1.4}
+.vx-bp .w{fill:var(--card)}
+.vx-bp .g{stroke:var(--wf)}.vx-bp .q{stroke:var(--tq);fill:none}.vx-bp .qt{fill:var(--tq);font:500 8.5px "JetBrains Mono",monospace}
+.vx-bp .hd{fill:currentColor;font:500 15px "Newsreader",serif}.vx-bp .lg{fill:currentColor;font:500 10px "Newsreader",serif}
+.vx-bp .tl{stroke:var(--tl);stroke-width:3;stroke-linecap:round}
+.vx-bp .hi{fill:var(--hi)}.vx-bp .ink{fill:currentColor}.vx-bp .bt{fill:var(--bg);font:600 7.5px "Hanken Grotesk",sans-serif}
+.vx-bp .n circle{fill:var(--or)}.vx-bp .n text{fill:#fff;font:600 8px "Hanken Grotesk",sans-serif}
+.vx-bp .d{stroke:var(--ink);stroke-dasharray:2 3;fill:none;opacity:.6}
+.vx-tb{display:grid;grid-template-columns:auto 1fr;border-top:1px solid var(--line);font:10.5px/1.5 "JetBrains Mono",monospace;background:var(--card)}
+.vx-tb span{padding:4px 10px;border-bottom:1px solid var(--line)}.vx-tb span:nth-child(odd){color:var(--soft);border-right:1px solid var(--line)}
+.vx-tb span:nth-last-child(-n+2){border-bottom:0}
+.vx-tb i{font:italic 500 13px "Newsreader",serif}
+ol.vx-leg{list-style:none;padding:0;margin:10px 0 0;counter-reset:n;font-size:14px;line-height:1.45}
+ol.vx-leg li{display:flex;gap:10px;align-items:baseline;margin-bottom:6px;counter-increment:n;padding:0;border:0}
+ol.vx-leg li:before{content:counter(n);flex:none;width:17px;height:17px;border-radius:50%;background:var(--or);color:#fff;font:600 10px/17px "Hanken Grotesk",sans-serif;text-align:center}
+ol.vx-leg b{display:inline;font-weight:600}ol.vx-leg span{color:var(--soft)}
+.svc li.pin .vx-bp .n{animation:vxpop .45s cubic-bezier(.34,1.56,.64,1) both}
+.svc li.pin .vx-bp .n:nth-of-type(2){animation-delay:.12s}.svc li.pin .vx-bp .n:nth-of-type(3){animation-delay:.24s}
+@keyframes vxpop{from{opacity:0;transform:scale(.4)}}
+.vx-bp .n{transform-box:fill-box;transform-origin:center}
+@media (prefers-reduced-motion:reduce){.play .vx-ly,.play .vx-lab,.play .vx-ph,.play .vx-to,.svc li.pin .vx-bp .n{animation:none}}
 </style></head><body><svg width="0" height="0" style="position:absolute"><filter id="rough"><feTurbulence type="fractalNoise" baseFrequency="0.06" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="1.6"/></filter></svg>
 <div class="top"><a class="logo" href="#">areïzos<span class="tld">.com</span></a><div class="lt"><button data-lang="es" data-umami-event="toggle-language" data-umami-event-to="es" aria-pressed="true">Es</button><span>/</span><button data-lang="en" data-umami-event="toggle-language" data-umami-event-to="en" aria-pressed="false">En</button></div></div>
 <main>
@@ -255,8 +350,37 @@ p[data-i=cl]::before{content:"🔑";font-size:14px}
 <p class="lede" data-i="lede">Webs, SEO, herramientas e IA para personas y empresas. Yo me encargo de la parte técnica.</p>
 </section>
 <details class="acc"><summary><small>01</small><span role="heading" aria-level="2" data-i="h2a">Servicios</span><i><em>↑</em></i></summary><div class="body">
+<div class="vx-cap"><div class="vx-iso" aria-hidden="true"><div class="vx-ly a"><i></i></div><div class="vx-ly b"><i></i></div><div class="vx-ly c"><i></i></div><div class="vx-ly d"><b></b><s></s><s></s><u></u><em></em></div></div>
+<div class="vx-lab" style="top:14px"><span>🖥️</span><div><span data-i="v1">La web</span><small data-i="v1s">diseño y textos</small></div></div>
+<div class="vx-lab" style="top:82px"><span>🌐</span><div><span data-i="v2">El dominio</span><small data-i="vd">tunegocio.com</small></div></div>
+<div class="vx-lab" style="top:150px"><span>✉️</span><div><span data-i="v3">El email</span><small data-i="v3s">hola@tunegocio.com</small></div></div>
+<div class="vx-lab" style="top:218px"><span>🔑</span><div><span data-i="v4">Los accesos</span><small data-i="v4s">admin: tú</small></div></div>
+<div class="vx-own">🔑 <span data-i="v5">Todo registrado a tu nombre</span><b data-i="v5b">tuyo</b></div></div>
 <ul class="svc">
- <li><span class="i" data-ic="web"></span><div><b data-i="m1t">Diseño web</b><span class="d" data-i="m1">Una web clara, rápida y fácil de mantener.</span><span class="more"><span data-i="x1">Diseño, textos y puesta en marcha, con dominio y alojamiento bien configurados. Luego te enseño a editarla, o me encargo yo de los cambios.</span></span></div></li>
+ <li><span class="i" data-ic="web"></span><div><b data-i="m1t">Diseño web</b><span class="d" data-i="m1">Una web clara, rápida y fácil de mantener.</span><span class="more"><span data-i="x1">Diseño, textos y puesta en marcha, con dominio y alojamiento bien configurados. Luego te enseño a editarla, o me encargo yo de los cambios.</span></span><span class="vx-hint" data-i="v21">Ver el plano ↓</span><div class="vx-pl"><div><div class="vx-bp">
+<svg viewBox="0 0 300 250" aria-hidden="true">
+<defs><marker id="vxar" viewBox="0 0 8 8" refX="4" refY="4" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 1L4 4L0 7" fill="none" stroke="var(--tq)" stroke-width="1.2"/></marker></defs>
+<rect class="k w" x="50" y="40" width="200" height="196" rx="6"/><path class="k" d="M50 56h200"/><circle cx="58" cy="48" r="2" fill="var(--or)"/><circle cx="66" cy="48" r="2" fill="var(--wf)"/><circle cx="74" cy="48" r="2" fill="var(--wf)"/>
+<text class="qt" x="150" y="51" style="fill:var(--soft)" data-i="vdl">🔒 tunegocio.com</text>
+<text class="lg" x="64" y="76">Lúa cerámica</text><path class="tl" d="M180 73h14M200 73h14M220 73h18"/>
+<rect class="hi" x="64" y="104" width="52" height="8"/><text class="hd" x="64" y="96" data-i="v22">Cerámica hecha</text><text class="hd" x="64" y="113" data-i="v23">a mano.</text>
+<path class="tl" d="M64 126h86M64 133h66"/>
+<rect class="ink" x="64" y="146" width="72" height="18" rx="4"/><text class="bt" x="71" y="158" data-i="v24">Reserva un taller</text>
+<rect class="k" x="182" y="102" width="54" height="62" rx="5"/><path class="g" d="M182 102l54 62M236 102l-54 62"/>
+<rect class="k" x="64" y="180" width="54" height="42" rx="4" style="stroke-width:1"/><rect class="k" x="123" y="180" width="54" height="42" rx="4" style="stroke-width:1"/><rect class="k" x="182" y="180" width="54" height="42" rx="4" style="stroke-width:1"/>
+<path class="q" d="M50 24h200" marker-start="url(#vxar)" marker-end="url(#vxar)"/><path class="q" d="M50 18v14M250 18v14" stroke-dasharray="2 2"/>
+<rect x="131" y="18" width="38" height="12" fill="var(--card)"/><text class="qt" x="134" y="27">390 px</text>
+
+<path class="q" d="M64 170h72" marker-start="url(#vxar)" marker-end="url(#vxar)"/><text class="qt" x="140" y="173">44 px</text>
+<g class="n"><circle cx="262" cy="48" r="8"/><text x="259.3" y="51">1</text></g>
+<g class="n"><circle cx="36" cy="100" r="8"/><text x="33.3" y="103">2</text></g>
+<g class="n"><circle cx="262" cy="133" r="8"/><text x="259.3" y="136">3</text></g>
+<g class="n"><circle cx="40" cy="155" r="8"/><text x="37.3" y="158">4</text></g>
+<path class="d" d="M236 133h18M48 155h16M44 100h16"/>
+</svg>
+<div class="vx-tb"><span data-i="v25">proyecto</span><span data-i="v26">Lúa cerámica (ejemplo)</span><span data-i="v27">plano</span><span data-i="v28">01 · móvil</span><span data-i="v29">firma</span><span><i>A. Reïzos</i></span></div></div>
+<ol class="vx-leg"><li><span><b data-i="vd">tunegocio.com</b> <span data-i="v30">a tu nombre, no al mío.</span></span></li><li><span><b data-i="v31">Titulares con voz</b> <span data-i="v32">una tipografía elegida para tu marca.</span></span></li><li><span><b data-i="v33">Imágenes ligeras</b> <span data-i="v34">para que cargue rápido en el móvil.</span></span></li><li><span><b data-i="v35">Botones de 44 px</b> <span data-i="v36">cómodos de tocar con el dedo.</span></span></li></ol>
+</div></div></div></li>
  <li><span class="i" data-ic="search"></span><div><b data-i="m2t">Que te encuentren en Google</b> <span class="d" data-i="m2">SEO, Search Console y analítica que funciona.</span><span class="more"><span data-i="x2">Reviso cómo te ve Google, arreglo lo técnico y te dejo Search Console y la analítica listas para entender quién te visita.</span></span></div></li>
  <li><span class="i" data-ic="sprout"></span><div><b data-i="m10t">Seguimiento de contactos</b> <span class="d" data-i="m10">Que nadie que te escriba se quede sin respuesta.</span><span class="more"><span data-i="x10">Mido qué páginas despiertan interés y ayudo a convertir esas visitas en conversaciones. Recordatorios sin prisa, solo a quien ha mostrado interés, y siempre con opción de no recibirlos.</span></span></div></li>
  <li><span class="i" data-ic="link"></span><div><b data-i="m3t">Herramientas conectadas</b> <span class="d" data-i="m3">Email, calendario, formularios y CRM hablando entre sí.</span><span class="more"><span data-i="x3">Conecto lo que ya usas para que los datos no se copien a mano: un formulario que llega al CRM, una reserva que aparece en el calendario.</span></span></div></li>
@@ -268,7 +392,11 @@ p[data-i=cl]::before{content:"🔑";font-size:14px}
  <li><span class="i" data-ic="learn"></span><div><b data-i="m9t">Formación para tu equipo</b> <span class="d" data-i="m9">Sesiones prácticas de herramientas e IA.</span><span class="more"><span data-i="x9">Sesiones prácticas con tus herramientas reales, para que el equipo gane soltura con la IA y el día a día.</span></span></div></li>
 </ul></div></details>
 <details class="acc"><summary><small>02</small><span role="heading" aria-level="2" data-i="l2">Cómo trabajo</span><i><em>↑</em></i></summary><div class="body">
-<ol class="steps tl"><li><b data-i="s1t">Un café o una videollamada</b>. <span data-i="s1">Me cuentas qué tienes, qué necesitas y cómo te lo imaginas. Sin compromiso.</span></li><li><b data-i="s2t">Mi propuesta</b>. <span data-i="s2">En pocos días te envío ideas, soluciones y un presupuesto cerrado. Sin sorpresas.</span></li><li><b data-i="s3t">Lo construyo</b>. <span data-i="s3">Te lo dejo listo y, si quieres, te enseño a mantenerlo tú. Si prefieres delegar, sigo aquí.</span></li></ol><p data-i="cl">Todo lo que construyo es tuyo: la web, el dominio, los accesos. Sin ataduras.</p></div></details>
+<div class="vx-ph3" aria-hidden="true">
+<div class="vx-ph"><div class="vx-st"><b>1</b><span>10:30</span></div><div class="vx-vid"><span data-i="v6">en llamada</span><i></i></div><div class="vx-bu" data-i="v7">Quiero una web para el taller 🙂</div><div class="vx-bu y" data-i="v8">¡Hecho! Te cuento cómo lo veo.</div><div class="vx-bu" data-i="v9">¿Café el jueves?</div></div>
+<div class="vx-ph"><div class="vx-st"><b>2</b><span data-i="v10">propuesta.pdf</span></div><div class="vx-h5" data-i="v11">Propuesta para Lúa cerámica</div><div class="vx-ck"><i></i><span data-i="v12">Web de 4 secciones</span></div><div class="vx-ck"><i></i><span data-i="v13">Dominio y email</span></div><div class="vx-ck"><i></i><span data-i="v14">Google, bien configurado</span></div><div class="vx-pr"><b><span data-i="v15">Presupuesto cerrado</span></b><span data-i="v16">Sin sorpresas</span></div><div class="vx-sg">Alex<small data-i="v17">¿empezamos?</small></div></div>
+<div class="vx-ph"><div class="vx-st"><b>3</b><span data-i="v18">en línea</span></div><div class="vx-u" data-i="vdl">🔒 tunegocio.com</div><div class="vx-hh" data-i="v19">Cerámica hecha a mano.</div><div class="vx-ii"></div><div class="vx-bb"></div><div class="vx-to"><i></i><span data-i="v20">Publicada. Los accesos son tuyos.</span></div></div>
+</div><ol class="steps tl"><li><b data-i="s1t">Un café o una videollamada</b>. <span data-i="s1">Me cuentas qué tienes, qué necesitas y cómo te lo imaginas. Sin compromiso.</span></li><li><b data-i="s2t">Mi propuesta</b>. <span data-i="s2">En pocos días te envío ideas, soluciones y un presupuesto cerrado. Sin sorpresas.</span></li><li><b data-i="s3t">Lo construyo</b>. <span data-i="s3">Te lo dejo listo y, si quieres, te enseño a mantenerlo tú. Si prefieres delegar, sigo aquí.</span></li></ol><p data-i="cl">Todo lo que construyo es tuyo: la web, el dominio, los accesos. Sin ataduras.</p></div></details>
 <details class="acc"><summary><small>03</small><span role="heading" aria-level="2" data-i="l3">Sobre mí</span><i><em>↑</em></i></summary><div class="body">
 <div class="term" aria-hidden="true"><div class="tbar"><i></i><i></i><i></i><span>~/areizos</span></div><div class="tout"></div></div>
 <p data-i="stmt" class="stmt">Más de veinte años en marketing digital para startups, empresas SaaS y tecnológicas.</p>
@@ -283,12 +411,12 @@ p[data-i=cl]::before{content:"🔑";font-size:14px}
 </main>
 <footer><span>© 2026 areïzos</span><nav class="soc"><a rel="me" href="https://www.linkedin.com/in/areizos">LinkedIn</a><a href="https://pleko.es/blog" data-href-es="https://pleko.es/blog" data-href-en="https://pleko.es/en/blog">Blog</a><a rel="me" href="https://github.com/areizos">GitHub</a></nav></footer>
 <script>
-const T={es:{photo:"Tu retrato",h1:"Tu web y tus herramientas, <mark>en buenas manos</mark>.",lede:"Webs, SEO, herramientas e IA para personas y empresas. Yo me encargo de la parte técnica.",cta:"Cuéntame qué necesitas",cmd:"hola --es",menu:"Menú",h2a:"Servicios",
+const T={es:{vd:"tunegocio.com",vdl:"🔒 tunegocio.com",v1:"La web",v1s:"diseño y textos",v2:"El dominio",v3:"El email",v3s:"hola@tunegocio.com",v4:"Los accesos",v4s:"admin: tú",v5:"Todo registrado a tu nombre",v5b:"tuyo",v6:"en llamada",v7:"Quiero una web para el taller 🙂",v8:"¡Hecho! Te cuento cómo lo veo.",v9:"¿Café el jueves?",v10:"propuesta.pdf",v11:"Propuesta para Lúa cerámica",v12:"Web de 4 secciones",v13:"Dominio y email",v14:"Google, bien configurado",v15:"Presupuesto cerrado",v16:"Sin sorpresas",v17:"¿empezamos?",v18:"en línea",v19:"Cerámica hecha a mano.",v20:"Publicada. Los accesos son tuyos.",v21:"Ver el plano ↓",v22:"Cerámica hecha",v23:"a mano.",v24:"Reserva un taller",v25:"proyecto",v26:"Lúa cerámica (ejemplo)",v27:"plano",v28:"01 · móvil",v29:"firma",v30:"a tu nombre, no al mío.",v31:"Titulares con voz",v32:"una tipografía elegida para tu marca.",v33:"Imágenes ligeras",v34:"para que cargue rápido en el móvil.",v35:"Botones de 44 px",v36:"cómodos de tocar con el dedo.",photo:"Tu retrato",h1:"Tu web y tus herramientas, <mark>en buenas manos</mark>.",lede:"Webs, SEO, herramientas e IA para personas y empresas. Yo me encargo de la parte técnica.",cta:"Cuéntame qué necesitas",cmd:"hola --es",menu:"Menú",h2a:"Servicios",
 m1t:"Diseño web",m1:"Una web clara, rápida y fácil de mantener.",m2t:"Que te encuentren en Google",m2:"SEO, Search Console y analítica que funciona.",m3t:"Herramientas conectadas",m3:"Email, calendario, formularios y CRM hablando entre sí.",m4t:"IA que te ahorra tiempo",m4:"Asistentes y automatizaciones que trabajan por ti.",m5t:"Una hora conmigo",m5:"Dudas, una segunda opinión o una revisión.",m6t:"Ayuda continua",m6:"Una sesión al mes y me escribes cuando te atasques.",m7t:"Dominio y email profesional",m7:"Tu dominio y un email con tu nombre, bien configurado.",m8t:"Tus números, claros",m8:"Un panel con lo que de verdad importa.",m9t:"Formación para tu equipo",m9:"Sesiones prácticas de herramientas e IA.",
 l2:"Cómo trabajo",s1t:"Un café o una videollamada",s1:"Me cuentas qué tienes, qué necesitas y cómo te lo imaginas. Sin compromiso.",s2t:"Mi propuesta",s2:"En pocos días te envío ideas, soluciones y un presupuesto cerrado. Sin sorpresas.",s3t:"Lo construyo",s3:"Te lo dejo listo y, si quieres, te enseño a mantenerlo tú. Si prefieres delegar, sigo aquí.",cl:"Todo lo que construyo es tuyo: la web, el dominio, los accesos. Sin ataduras.",
 l3:"Sobre mí",stmt:"Más de veinte años en marketing digital para startups, empresas SaaS y tecnológicas.",a1:"He trabajado en startups, empresas SaaS y tecnológicas en Londres y Barcelona, siempre entre el marketing, los datos y las herramientas.",a2:"Mi trabajo se basa en procesos claros, herramientas bien elegidas y soluciones que el cliente pueda mantener.",a3:"Mi trayectoria completa, en LinkedIn <span class=\"la\">→</span>",by:"Marketing digital y tecnología",pk0:"Automatización e IA",pk:"Para proyectos de automatización e IA a medida, trabajo como pleko.es.",q:"Me gusta que la tecnología trabaje para las personas, no al revés.",
 h2d:"Hablamos",x1:"Diseño, textos y puesta en marcha, con dominio y alojamiento bien configurados. Luego te enseño a editarla, o me encargo yo de los cambios.",x2:"Reviso cómo te ve Google, arreglo lo técnico y te dejo Search Console y la analítica listas para entender quién te visita.",m10t:"Seguimiento de contactos",m10:"Que nadie que te escriba se quede sin respuesta.",x10:"Mido qué páginas despiertan interés y ayudo a convertir esas visitas en conversaciones. Recordatorios sin prisa, solo a quien ha mostrado interés, y siempre con opción de no recibirlos.",x3:"Conecto lo que ya usas para que los datos no se copien a mano: un formulario que llega al CRM, una reserva que aparece en el calendario.",x4:"Asistentes que responden lo de siempre, resúmenes automáticos y tareas repetitivas que dejan de ser tuyas.",x5:"Una videollamada para resolver dudas concretas, revisar tu web o decidir qué herramienta te conviene.",x6:"Una sesión mensual para revisar lo que hay y avanzar, y un canal directo para las urgencias del día a día.",x7:"Compro o traslado tu dominio y configuro el email con tu nombre para que llegue a la bandeja de entrada, no a spam.",x8:"Un panel sencillo con ventas, visitas o lo que importe en tu caso, actualizado solo y fácil de leer.",x9:"Sesiones prácticas con tus herramientas reales, para que el equipo gane soltura con la IA y el día a día.",c1:"¿No sabes muy bien qué necesitas? Escríbeme igualmente y lo vemos.",w1t:"WhatsApp",w2t:"Email"},
-en:{photo:"Your portrait",h1:"Your website and your tools, <mark>in good hands</mark>.",lede:"Websites, SEO, tools and AI for people and companies. I take care of the technical side.",cta:"Tell me what you need",cmd:"hello --en",menu:"Menu",h2a:"Services",
+en:{vd:"yourbusiness.com",vdl:"🔒 yourbusiness.com",v1:"The website",v1s:"design and copy",v2:"The domain",v3:"The email",v3s:"hello@yourbusiness.com",v4:"The logins",v4s:"admin: you",v5:"Everything registered in your name",v5b:"yours",v6:"on a call",v7:"I'd like a website for the studio 🙂",v8:"Sure! Here's how I see it.",v9:"Coffee on Thursday?",v10:"proposal.pdf",v11:"Proposal for Lúa ceramics",v12:"4-section website",v13:"Domain and email",v14:"Google, set up properly",v15:"Fixed quote",v16:"No surprises",v17:"shall we start?",v18:"live",v19:"Handmade ceramics.",v20:"Live. The logins are yours.",v21:"See the blueprint ↓",v22:"Handmade",v23:"ceramics.",v24:"Book a workshop",v25:"project",v26:"Lúa ceramics (example)",v27:"drawing",v28:"01 · mobile",v29:"signed",v30:"in your name, not mine.",v31:"Headlines with a voice",v32:"a typeface chosen for your brand.",v33:"Light images",v34:"so it loads fast on a phone.",v35:"44 px buttons",v36:"easy to tap with a thumb.",photo:"Your portrait",h1:"Your website and your tools, <mark>in good hands</mark>.",lede:"Websites, SEO, tools and AI for people and companies. I take care of the technical side.",cta:"Tell me what you need",cmd:"hello --en",menu:"Menu",h2a:"Services",
 m1t:"Websites",m1:"A clear, fast site that's easy to keep up.",m2t:"Getting found on Google",m2:"SEO, Search Console and analytics that work.",m3t:"Tools, connected",m3:"Email, calendar, forms and CRM talking to each other.",m4t:"AI that saves you time",m4:"Assistants and automations that work for you.",m5t:"An hour with me",m5:"Questions, a second opinion or a review.",m6t:"Ongoing help",m6:"A monthly session, and message me when you get stuck.",m7t:"Domain and business email",m7:"Your domain and an email with your name, set up properly.",m8t:"Your numbers, clear",m8:"A dashboard with what really matters.",m9t:"Training for your team",m9:"Hands-on sessions on tools and AI.",
 l2:"How I work",s1t:"A coffee or a video call",s1:"You tell me what you have, what you need and how you picture it. No strings attached.",s2t:"My proposal",s2:"Within a few days I send you ideas, solutions and a fixed quote. No surprises.",s3t:"I build it",s3:"Ready to go and, if you like, I'll teach you to look after it yourself. Rather hand it over? I'm still here.",cl:"Everything I build is yours: the site, the domain, the logins. No lock-in.",
 l3:"About",stmt:"Over twenty years in digital marketing for startups, SaaS and tech companies.",a1:"I have worked in startups, SaaS and technology companies in London and Barcelona, always between marketing, data and tools.",a2:"My work is built on clear processes, well-chosen tools and solutions clients can maintain themselves.",a3:"My full background is on LinkedIn <span class=\"la\">→</span>",by:"Digital marketing and technology",pk0:"Automation and AI",pk:"For custom automation and AI projects, I work as pleko.es.",q:"I like technology that works for people, not the other way round.",
@@ -342,7 +470,7 @@ document.querySelectorAll('.btn,.lt button,.pleko,.soc a').forEach(b=>b.addEvent
 (function(){const ul=document.querySelector('ul.svc');if(!ul)return;const L=[...ul.children],det=ul.closest('details');
 const fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
 const pins=new Set();let cur=-1,hov=-1,raf=0;
-function show(f){L.forEach((li,k)=>{li.classList.toggle('on',pins.has(k)||k===f);const d=Math.abs(k-f);li.style.setProperty('--m',f<0?0:d===0?1:d===1?.45:d===2?.15:0)})}
+function show(f){L.forEach((li,k)=>{li.classList.toggle('on',pins.has(k)||k===f);li.classList.toggle('pin',pins.has(k));const d=Math.abs(k-f);li.style.setProperty('--m',f<0?0:d===0?1:d===1?.45:d===2?.15:0)})}
 function tick(){raf=0;if(!det.open)return;
  if(pins.size){show(-1);return}            // something pinned: auto effect pauses
  if(fine){show(hov);return}
@@ -353,6 +481,7 @@ function tick(){raf=0;if(!det.open)return;
 const q=()=>{if(!raf)raf=requestAnimationFrame(tick)};
 addEventListener('scroll',q,{passive:true});addEventListener('resize',q);
 det.addEventListener('toggle',()=>{if(!det.open){pins.clear();hov=-1;cur=-1;show(-1)}q()});
+document.querySelectorAll('.vx-pl').forEach(x=>x.addEventListener('click',e=>e.stopPropagation()));
 L.forEach((li,k)=>{li.addEventListener('click',()=>{
   if(pins.has(k))pins.delete(k);else{ if(!pins.size&&li.classList.contains('on')&&!fine){} pins.add(k)}
   q()});
